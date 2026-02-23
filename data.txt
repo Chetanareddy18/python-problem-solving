@@ -1,0 +1,10 @@
+Rohit,17,M
+Bhavya,29,F
+Yassu,32,M
+Sivaram,19,M
+Varun,20,M
+Suma,45,F
+Sudha,50,M
+Leela,65,F
+Hari,52,M
+Naga,48,F

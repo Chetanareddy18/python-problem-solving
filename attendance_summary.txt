@@ -1,0 +1,3 @@
+Chetana,a,p,p,a,p
+Ajay,p,a,a,a,p
+Vijay,a,a,p,p,p

@@ -1,0 +1,10 @@
+Rohit,98,93
+Bhavya,89,80
+Yassu,79,89
+Sivaram,67,63
+Varun,50,70
+Suma,79,89
+Sudha,90,91
+Leela,88,80
+Hari,86,82
+Naga,80,81
